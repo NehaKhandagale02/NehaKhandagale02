@@ -10,12 +10,12 @@ Skilled in REST APIs, security, databases, and cloud-native tools like Docker an
 
 ## 👩‍💻 About Me
 
-- 💻 Java Full Stack Developer
-- ⚙️ Backend Specialist with **Spring Boot & Microservices**
-- 🔐 Experienced in **Spring Security & JWT Authentication**
-- 🗄️ Databases: **PostgreSQL, MySQL**
-- 🐳 Containerization with **Docker & Kubernetes**
-- 🚀 CI/CD using **Jenkins**
+- 💻 Java Full Stack Developer  
+- ⚙️ Backend Specialist with **Spring Boot & Microservices**  
+- 🔐 Experienced in **Spring Security & JWT Authentication**  
+- 🗄️ Databases: **PostgreSQL, MySQL**  
+- 🐳 Containerization with **Docker & Kubernetes**  
+- 🚀 CI/CD using **Jenkins**  
 - 📍 Based in **Pune, India**
 
 ---
@@ -27,6 +27,8 @@ Skilled in REST APIs, security, databases, and cloud-native tools like Docker an
 ![Java](https://img.shields.io/badge/Java-orange?style=for-the-badge&logo=openjdk)
 ![Spring Boot](https://img.shields.io/badge/SpringBoot-green?style=for-the-badge&logo=spring)
 ![Spring MVC](https://img.shields.io/badge/SpringMVC-green?style=for-the-badge&logo=spring)
+![Spring Data JPA](https://img.shields.io/badge/SpringDataJPA-green?style=for-the-badge&logo=spring)
+![Hibernate](https://img.shields.io/badge/Hibernate-yellow?style=for-the-badge&logo=hibernate)
 ![Spring Security](https://img.shields.io/badge/SpringSecurity-green?style=for-the-badge&logo=spring)
 
 ### 🗄 Database
@@ -60,9 +62,9 @@ Skilled in REST APIs, security, databases, and cloud-native tools like Docker an
 
 ### 🧰 IDEs
 
-![IntelliJ](https://img.shields.io/badge/IntelliJ-black?style=for-the-badge&logo=intellijidea)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ-black?style=for-the-badge&logo=intellijidea)
 ![Eclipse](https://img.shields.io/badge/Eclipse-purple?style=for-the-badge&logo=eclipse)
-![VSCode](https://img.shields.io/badge/VSCode-blue?style=for-the-badge&logo=visualstudiocode)
+![VS Code](https://img.shields.io/badge/VSCode-blue?style=for-the-badge&logo=visualstudiocode)
 
 ---
 
@@ -73,7 +75,7 @@ Worked on **Government Insurance Backend System** focusing on citizen eligibilit
 ### Responsibilities
 
 - Developed **REST APIs using Spring Boot**
-- Implemented **authentication and authorization**
+- Implemented **authentication and authorization using Spring Security & JWT**
 - Worked with **PostgreSQL database**
 - Assisted in **production support, bug fixes, and enhancements**
 - Collaborated with team for **backend service development**
@@ -82,4 +84,9 @@ Worked on **Government Insurance Backend System** focusing on citizen eligibilit
 
 # 📫 Connect With Me
 
-[![GitHub](https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github)](https://github.com/nehakhandagle0202)
+📧 **Email:** khandagaleneha24@gmail.com  
+
+📱 **Phone:** +91 8329513840  
+
+💻 **GitHub:**  
+https://github.com/nehakhandagle0202
