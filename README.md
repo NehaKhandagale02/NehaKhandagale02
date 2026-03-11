@@ -66,30 +66,6 @@ Skilled in REST APIs, security, databases, and cloud-native tools like Docker an
 
 ---
 
-# 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nehakhandagle0202&show_icons=true&theme=tokyonight)
-
----
-
-# 🔥 GitHub Streak
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=nehakhandagle0202&theme=tokyonight)
-
----
-
-# 🏆 GitHub Trophies
-
-![trophy](https://github-profile-trophy.vercel.app/?username=nehakhandagle0202&theme=onedark&row=1&column=6)
-
----
-
-# 📈 Top Languages
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=nehakhandagle0202&layout=compact&theme=tokyonight)
-
----
-
 # 💼 Professional Experience
 
 Worked on **Government Insurance Backend System** focusing on citizen eligibility assessment.
